@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Todo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🚀 TaskFlow</h1>
+        <p>Smart Productivity Manager</p>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <span id="total">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <span id="completed">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Productivity</h3>
+            <span id="score">0%</span>
+        </div>
+
+    </section>
+
+
+
+    <section class="task-box">
+
+        <input 
+        type="text" 
+        id="taskInput"
+        placeholder="Enter your task">
+
+
+        <select id="category">
+
+            <option>
+                Study
+            </option>
+
+            <option>
+                Work
+            </option>
+
+            <option>
+                Personal
+            </option>
+
+            <option>
+                Health
+            </option>
+
+        </select>
+
+
+
+        <select id="priority">
+
+            <option value="High">
+                🔴 High
+            </option>
+
+            <option value="Medium">
+                🟡 Medium
+            </option>
+
+            <option value="Low">
+                🟢 Low
+            </option>
+
+        </select>
+
+
+        <input type="date" id="date">
+
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+
+    </section>
+
+
+
+    <section class="controls">
+
+        <input 
+        type="text" 
+        id="search"
+        placeholder="Search tasks..."
+        onkeyup="displayTasks()">
+
+
+        <select id="filter" onchange="displayTasks()">
+
+            <option value="All">
+                All
+            </option>
+
+            <option value="Completed">
+                Completed
+            </option>
+
+            <option value="Pending">
+                Pending
+            </option>
+
+        </select>
+
+
+    </section>
+
+
+
+    <div class="progress">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+
+
+    <ul id="taskList"></ul>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
